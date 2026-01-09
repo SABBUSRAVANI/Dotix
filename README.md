@@ -1,70 +1,61 @@
-# Getting Started with Create React App
+# Job Scheduler & Automation System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application for managing background tasks and job automation. Built with React.js, this system allows users to create, track, and manage jobs with real-time status updates and webhook integrations.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- **Job Creation**: Create jobs with custom task names, JSON payloads, and priority levels
+- **Real-time Job Tracking**: Monitor job status (pending, running, completed)
+- **Priority Management**: Organize jobs by priority (Low, Medium, High)
+- **Job Dashboard**: View all jobs in a clean, filterable table interface
+- **Job Details View**: Inspect complete job information including payload data
+- **Webhook Integration**: Automatic webhook triggers when jobs complete
+- **Webhook Logs**: Track all webhook events with timestamps and payloads
+- **Local Storage**: Persistent data storage across browser sessions
+- **Responsive Design**: Fully responsive UI that works on desktop, tablet, and mobile
+- **Filter & Search**: Filter jobs by status and priority
 
-### `npm start`
+## 📋 Table of Contents
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- [Tech Stack](#tech-stack)
+- [Setup Instructions](#setup-instructions)
+- [Project Structure](#project-structure)
+- [Usage Guide](#usage-guide)
+- [API Endpoints](#api-endpoints)
+- [Database Schema](#database-schema)
+- [Features Implemented](#features-implemented)
+- [Screenshots](#screenshots)
+- [Contributing](#contributing)
+- [License](#license)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+### Frontend
+- **React.js** (Next.js preferred but vanilla React used)
+- **CSS3** with modern styling
+- **Responsive Design** (Mobile-first approach)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Backend
+- **Node.js** with Express.js (or Fastify)
+- **REST APIs** for job management
 
-### `npm run build`
+### Database
+- **MySQL** (or SQLite for development)
+- Jobs table with proper schema design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Optional Technologies
+- **TypeScript** for type safety
+- **Prisma/Sequelize** for ORM
+- **Docker** for containerization
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📦 Setup Instructions
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- MySQL database (optional for full implementation)
 
-### `npm run eject`
+### Installation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Clone the repository**
+```bash
